@@ -1,11 +1,10 @@
 # ============================================================
-# Merged hosts file - generated 2026-12-22 15:50 UTC by hosts-merger
+# Merged hosts file - generated 2026-12-22 15:53 UTC by hosts-merger
 # Sources (priority top-down):
 #   1. spotify_hosts
 #   2. roblox_hosts
-#   3. anthropic_hosts
-#   4. malw.link
-#   5. geohide_ru_hosts
+#   3. malw.link
+#   4. geohide_ru_hosts
 # ============================================================
 
 127.0.0.1  localhost
@@ -14,35 +13,6 @@
 
 # === roblox_hosts: 18.65.39.105 (1 domain) ===
 18.65.39.105       tr.rbxcdn.com
-
-# === anthropic_hosts: 31.58.216.201 (27 domains) ===
-31.58.216.201      a-api.anthropic.com
-31.58.216.201      a-cdn.anthropic.com
-31.58.216.201      a.claude.ai
-31.58.216.201      anthropic.com
-31.58.216.201      api.anthropic.com
-31.58.216.201      api.claude.ai
-31.58.216.201      api.claude.com
-31.58.216.201      api.console.anthropic.com
-31.58.216.201      assets-proxy.anthropic.com
-31.58.216.201      auth.anthropic.com
-31.58.216.201      claude.ai
-31.58.216.201      claude.com
-31.58.216.201      claudemcpclient.com
-31.58.216.201      claudeusercontent.com
-31.58.216.201      console.anthropic.com
-31.58.216.201      downloads.claude.ai
-31.58.216.201      platform.claude.ai
-31.58.216.201      platform.claude.com
-31.58.216.201      s-cdn.anthropic.com
-31.58.216.201      statsig.anthropic.com
-31.58.216.201      status.anthropic.com
-31.58.216.201      support.anthropic.com
-31.58.216.201      www.anthropic.com
-31.58.216.201      www.claude.ai
-31.58.216.201      www.claude.com
-31.58.216.201      www.claudemcpclient.com
-31.58.216.201      www.claudeusercontent.com
 
 # === malw.link: 185.31.40.18 (1 domain) ===
 185.31.40.18       test.dns.malw.link
@@ -196,6 +166,13 @@
 48.102.233.174     stitch.withgoogle.com
 48.102.233.174     webchannel-alkalimakersuite-pa.clients6.google.com
 
+# === Claude (malw.link) ===
+217.60.179.6       a.claude.ai
+217.60.179.6       api.anthropic.com
+217.60.179.6       claude.ai
+217.60.179.6       console.anthropic.com
+217.60.179.6       platform.claude.com
+
 # === Linear (malw.link) ===
 217.60.179.6       client-api.linear.app
 217.60.179.6       constellation.linear.app
@@ -243,8 +220,10 @@
 217.60.179.6       patreon.com
 217.60.179.6       www.patreon.com
 
-# === geohide_ru_hosts: 37.221.93.128 (895 domains) ===
+# === geohide_ru_hosts: 37.221.93.128 (917 domains) ===
 37.221.93.128      37signals.com
+37.221.93.128      a-api.anthropic.com
+37.221.93.128      a-cdn.anthropic.com
 37.221.93.128      a-lemmy.fmhy.net
 37.221.93.128      aave.com
 37.221.93.128      access.broadcom.com
@@ -267,6 +246,7 @@
 37.221.93.128      alkalicore-pa.clients6.google.com
 37.221.93.128      amd.com
 37.221.93.128      analog.com
+37.221.93.128      anthropic.com
 37.221.93.128      antigravity-pa.googleapis.com
 37.221.93.128      antigravity-unleash.goog
 37.221.93.128      antigravity.google
@@ -275,6 +255,9 @@
 37.221.93.128      api.blue.mongodb.com
 37.221.93.128      api.cdnlibs.org
 37.221.93.128      api.cerebras.ai
+37.221.93.128      api.claude.ai
+37.221.93.128      api.claude.com
+37.221.93.128      api.console.anthropic.com
 37.221.93.128      api.deepl.com
 37.221.93.128      api.fmhy.net
 37.221.93.128      api.groq.com
@@ -307,11 +290,13 @@
 37.221.93.128      assessments.naukri.com
 37.221.93.128      assessments.nc.naukri.com
 37.221.93.128      assets-configurator.chess.com
+37.221.93.128      assets-proxy.anthropic.com
 37.221.93.128      assets.staging.assessment.nc.naukri.com
 37.221.93.128      assets.x.ai
 37.221.93.128      astockcdn.net
 37.221.93.128      atlassian.com
 37.221.93.128      audacy.com
+37.221.93.128      auth.anthropic.com
 37.221.93.128      authenticate.cursor.sh
 37.221.93.128      authenticator.cursor.sh
 37.221.93.128      autocad.com
@@ -387,6 +372,9 @@
 37.221.93.128      clashofclans.com
 37.221.93.128      clashroyale.com
 37.221.93.128      clashroyaleapp.com
+37.221.93.128      claude.com
+37.221.93.128      claudemcpclient.com
+37.221.93.128      claudeusercontent.com
 37.221.93.128      clickup.com
 37.221.93.128      cm.naukri.com
 37.221.93.128      cms-images.mmst.eu
@@ -447,6 +435,7 @@
 37.221.93.128      dola.com
 37.221.93.128      download.teamviewer.com
 37.221.93.128      download.todesktop.com
+37.221.93.128      downloads.claude.ai
 37.221.93.128      downloads.cursor.com
 37.221.93.128      dr.miromind.ai
 37.221.93.128      dtm8.dinamicagenerale.com
@@ -703,6 +692,7 @@
 37.221.93.128      people-pa.clients6.google.com
 37.221.93.128      pg.naukri.com
 37.221.93.128      pi.ai
+37.221.93.128      platform.claude.ai
 37.221.93.128      platform.parallel.ai
 37.221.93.128      play.date
 37.221.93.128      playground.google
@@ -752,6 +742,7 @@
 37.221.93.128      rmsbulkupload.naukri.com
 37.221.93.128      rmsmail.naukri.com
 37.221.93.128      romsgames.net
+37.221.93.128      s-cdn.anthropic.com
 37.221.93.128      s.deepl.com
 37.221.93.128      s.last.fm
 37.221.93.128      saa.last.fm
@@ -793,6 +784,8 @@
 37.221.93.128      static.naukri.com
 37.221.93.128      static.staging.assessment.nc.naukri.com
 37.221.93.128      stats.fmhy.net
+37.221.93.128      statsig.anthropic.com
+37.221.93.128      status.anthropic.com
 37.221.93.128      status.fmhy.net
 37.221.93.128      status.strava.com
 37.221.93.128      status.tuta.com
@@ -825,6 +818,7 @@
 37.221.93.128      supercellstore.com
 37.221.93.128      superpharm.eu
 37.221.93.128      superpharm.pl
+37.221.93.128      support.anthropic.com
 37.221.93.128      support.broadcom.com
 37.221.93.128      support.deepl.com
 37.221.93.128      support.last.fm
@@ -912,6 +906,7 @@
 37.221.93.128      www.affinity.studio
 37.221.93.128      www.amd.com
 37.221.93.128      www.analog.com
+37.221.93.128      www.anthropic.com
 37.221.93.128      www.antigravity-unleash.goog
 37.221.93.128      www.antigravity.google
 37.221.93.128      www.arduino.cc
@@ -954,6 +949,10 @@
 37.221.93.128      www.chatgpt.site
 37.221.93.128      www.chess.com
 37.221.93.128      www.cici.com
+37.221.93.128      www.claude.ai
+37.221.93.128      www.claude.com
+37.221.93.128      www.claudemcpclient.com
+37.221.93.128      www.claudeusercontent.com
 37.221.93.128      www.clickup.com
 37.221.93.128      www.codeium.com
 37.221.93.128      www.coreweave.com
