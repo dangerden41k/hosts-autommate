@@ -1,9 +1,9 @@
 # ============================================================
-# Merged hosts file - generated 2026-12-30 05:25 UTC by hosts-merger
+# Merged hosts file - generated 2026-12-30 09:25 UTC by hosts-merger
 # Sources (priority top-down):
 #   1. spotify_hosts
 #   2. roblox_hosts
-#   3. malw.link
+#   3. anthropic_hosts
 #   4. geohide_ru_hosts
 # ============================================================
 
@@ -14,225 +14,54 @@
 # === roblox_hosts: 18.65.39.105 (1 domain) ===
 18.65.39.105       tr.rbxcdn.com
 
-# === malw.link: 185.31.40.18 (1 domain) ===
-185.31.40.18       test.dns.malw.link
+# === anthropic_hosts: 31.58.216.201 (27 domains) ===
+31.58.216.201      a-api.anthropic.com
+31.58.216.201      a-cdn.anthropic.com
+31.58.216.201      a.claude.ai
+31.58.216.201      anthropic.com
+31.58.216.201      api.anthropic.com
+31.58.216.201      api.claude.ai
+31.58.216.201      api.claude.com
+31.58.216.201      api.console.anthropic.com
+31.58.216.201      assets-proxy.anthropic.com
+31.58.216.201      auth.anthropic.com
+31.58.216.201      claude.ai
+31.58.216.201      claude.com
+31.58.216.201      claudemcpclient.com
+31.58.216.201      claudeusercontent.com
+31.58.216.201      console.anthropic.com
+31.58.216.201      downloads.claude.ai
+31.58.216.201      platform.claude.ai
+31.58.216.201      platform.claude.com
+31.58.216.201      s-cdn.anthropic.com
+31.58.216.201      statsig.anthropic.com
+31.58.216.201      status.anthropic.com
+31.58.216.201      support.anthropic.com
+31.58.216.201      www.anthropic.com
+31.58.216.201      www.claude.ai
+31.58.216.201      www.claude.com
+31.58.216.201      www.claudemcpclient.com
+31.58.216.201      www.claudeusercontent.com
 
-# === malw.link: 130.255.77.28 (1 domain) ===
-130.255.77.28      ntc.party
-
-# === malw.link: 179.254.166.171 (2 domains) ===
-179.254.166.171    game.clashroyaleapp.com
-179.254.166.171    game.mocogame.com
-
-# === malw.link: 164.5.224.81 (1 domain) ===
-164.5.224.81       gamea.clashofclans.com
-
-# === malw.link: 48.102.233.174 (1 domain) ===
-48.102.233.174     game.brawlstarsgame.com
-
-# === malw.link: 57.144.248.34 (5 domains) ===
-57.144.248.34      b.i.instagram.com
-57.144.248.34      help.instagram.com
-57.144.248.34      instagram.com
-57.144.248.34      www.instagram.com
-57.144.248.34      z-p42-chat-e2ee-ig.facebook.com
-
-# === OpenAI (malw.link) ===
-217.60.179.6       ab.chatgpt.com
-217.60.179.6       android.chat.openai.com
-217.60.179.6       api.openai.com
-217.60.179.6       auth.openai.com
-217.60.179.6       auth0.openai.com
-217.60.179.6       cdn.oaistatic.com
-217.60.179.6       cdn.platform.openai.com
-217.60.179.6       chatgpt.com
-217.60.179.6       developers.openai.com
-217.60.179.6       files.oaiusercontent.com
-217.60.179.6       ios.chat.openai.com
-217.60.179.6       operator.chatgpt.com
-217.60.179.6       platform.openai.com
-217.60.179.6       sdmntpritalynorth.oaiusercontent.com
-217.60.179.6       sdmntprnortheu.oaiusercontent.com
-217.60.179.6       sdmntprpolandcentral.oaiusercontent.com
-217.60.179.6       sdmntprukwest.oaiusercontent.com
-217.60.179.6       sora.chatgpt.com
-217.60.179.6       tcr9i.chat.openai.com
-217.60.179.6       videos.openai.com
-217.60.179.6       webrtc.chatgpt.com
-
-# === Microsoft (malw.link) ===
-217.60.179.6       copilot.microsoft.com
-217.60.179.6       edgeservices.bing.com
-217.60.179.6       rewards.bing.com
-217.60.179.6       sydney.bing.com
-
-# === GitHub Copilot (malw.link) ===
-217.60.179.6       api.github.com
-217.60.179.6       api.individual.githubcopilot.com
-217.60.179.6       proxy.individual.githubcopilot.com
-
-# === JetBrains (malw.link) ===
-217.60.179.6       account.jetbrains.com
-217.60.179.6       api.jetbrains.ai
-217.60.179.6       datalore.jetbrains.com
-217.60.179.6       download.jetbrains.com
-217.60.179.6       plugins.jetbrains.com
-
-# === ElevenLabs (malw.link) ===
-217.60.179.6       api.elevenlabs.io
-217.60.179.6       api.us.elevenlabs.io
-217.60.179.6       elevenlabs.io
-217.60.179.6       elevenreader.io
-217.60.179.6       help.elevenlabs.io
-
-# === Grok (malw.link) ===
-217.60.179.6       accounts.x.ai
-217.60.179.6       assets.grok.com
-217.60.179.6       grok.com
-
-# === Tidal (malw.link) ===
-217.60.179.6       api-global.squareup.com
-217.60.179.6       api.squareup.com
-217.60.179.6       api.tidal.com
-217.60.179.6       auth.tidal.com
-217.60.179.6       dd.tidal.com
-217.60.179.6       geolocation.onetrust.com
-217.60.179.6       images.tidal.com
-217.60.179.6       link.tidal.com
-217.60.179.6       listen.tidal.com
-217.60.179.6       login.tidal.com
-217.60.179.6       resources.tidal.com
-
-# === Supercell (malw.link) ===
-217.60.179.6       accounts.supercell.com
-217.60.179.6       cdn.id.supercell.com
-217.60.179.6       clashofclans.inbox.supercell.com
-217.60.179.6       game-assets.brawlstarsgame.com
-217.60.179.6       game-assets.clashofclans.com
-217.60.179.6       game-assets.clashroyaleapp.com
-217.60.179.6       security.id.supercell.com
-217.60.179.6       store.supercell.com
-
-# === DeepL (malw.link) ===
-217.60.179.6       api-free.deepl.com
-217.60.179.6       auth.deepl.com
-217.60.179.6       backend.deepl.com
-217.60.179.6       checkout.www.deepl.com
-217.60.179.6       clearance.deepl.com
-217.60.179.6       deepl.com
-217.60.179.6       dict.deepl.com
-217.60.179.6       errortracking.deepl.com
-217.60.179.6       gtm.deepl.com
-217.60.179.6       ita-free.app.deepl.com
-217.60.179.6       ita-free.www.deepl.com
-217.60.179.6       login-wall.deepl.com
-217.60.179.6       oneshot-free.www.deepl.com
-217.60.179.6       ott.deepl.com
-217.60.179.6       shield.deepl.com
-217.60.179.6       voice-proxy.www.deepl.com
-217.60.179.6       w.deepl.com
-217.60.179.6       write-free.www.deepl.com
-217.60.179.6       www.deepl.com
-217.60.179.6       www2.deepl.com
-
-# === Deezer (malw.link) ===
-217.60.179.6       deezer.com
-217.60.179.6       payment.deezer.com
-217.60.179.6       upsx.weather.com
-217.60.179.6       weather.com
-217.60.179.6       www.deezer.com
-
-# === Google (malw.link) ===
-48.102.233.174     aisandbox-pa.googleapis.com
-48.102.233.174     aistudio.google.com
-48.102.233.174     aitestkitchen.withgoogle.com
-48.102.233.174     alkalimakersuite-pa.clients6.google.com
-48.102.233.174     api.fitbit.com
-48.102.233.174     assistant-s3-pa.googleapis.com
-48.102.233.174     fitbit-pa.googleapis.com
-48.102.233.174     fitbit.google.com
-48.102.233.174     fitbitvestibuleshim-pa.googleapis.com
-48.102.233.174     flow.google.com
-48.102.233.174     gemini.google.com
-48.102.233.174     geminiweb-pa.clients6.google.com
-48.102.233.174     generativelanguage.googleapis.com
-48.102.233.174     jules.google.com
-48.102.233.174     labs.google
-48.102.233.174     notebook.google.com
-48.102.233.174     notebooklm.google.com
-48.102.233.174     o.pki.goog
-48.102.233.174     proactivebackend-pa.googleapis.com
-48.102.233.174     robinfrontend-pa.googleapis.com
-48.102.233.174     stitch.withgoogle.com
-48.102.233.174     webchannel-alkalimakersuite-pa.clients6.google.com
-
-# === Claude (malw.link) ===
-217.60.179.6       a.claude.ai
-217.60.179.6       api.anthropic.com
-217.60.179.6       claude.ai
-217.60.179.6       console.anthropic.com
-217.60.179.6       platform.claude.com
-
-# === Linear (malw.link) ===
-217.60.179.6       client-api.linear.app
-217.60.179.6       constellation.linear.app
-217.60.179.6       linear.app
-217.60.179.6       public.linear.app
-217.60.179.6       s.linear.app
-217.60.179.6       static.linear.app
-217.60.179.6       uploads.linear.app
-
-# === Notion (malw.link) ===
-217.60.179.6       app.notion.com
-217.60.179.6       calendar.notion.so
-217.60.179.6       www.notion.so
-
-# === Canva (malw.link) ===
-217.60.179.6       content-management-files.canva.com
-217.60.179.6       static.canva.com
-217.60.179.6       www.canva.com
-
-# === TikTok (malw.link) ===
-217.60.179.6       www.tiktok.com
-
-# === Web Archive (malw.link) ===
-217.60.179.6       web.archive.org
-
-# === NVIDIA (malw.link) ===
-217.60.179.6       developer.nvidia.com
-
-# === Parsec (malw.link) ===
-217.60.179.6       builds.parsec.app
-
-# === Truth Social (malw.link) ===
-217.60.179.6       static-assets-1.truthsocial.com
-217.60.179.6       truthsocial.com
-
-# === Imgur (malw.link) ===
-217.60.179.6       api.imgur.com
-
-# === Dyson (malw.link) ===
-217.60.179.6       dyson.com
-217.60.179.6       www.dyson.com
-217.60.179.6       www.dyson.fr
-
-# === Patreon (malw.link) ===
-217.60.179.6       patreon.com
-217.60.179.6       www.patreon.com
-
-# === geohide_ru_hosts: 31.25.239.132 (299 domains) ===
+# === geohide_ru_hosts: 31.25.239.132 (339 domains) ===
 31.25.239.132      37signals.com
 31.25.239.132      a-lemmy.fmhy.net
 31.25.239.132      access.broadcom.com
+31.25.239.132      accounts.x.ai
 31.25.239.132      agentn.api2.cursor.sh
 31.25.239.132      agentn.api5.cursor.sh
 31.25.239.132      agentn.global.api4.cursor.sh
 31.25.239.132      aicode.googleapis.com
+31.25.239.132      aistudio.google.com
+31.25.239.132      alkalimakersuite-pa.clients6.google.com
+31.25.239.132      android.chat.openai.com
 31.25.239.132      antigravity-unleash.goog
+31.25.239.132      api-free.deepl.com
 31.25.239.132      api.cerebras.ai
-31.25.239.132      api.console.anthropic.com
+31.25.239.132      api.fitbit.com
 31.25.239.132      api.home-connect.com
 31.25.239.132      api.manus.im
+31.25.239.132      api.us.elevenlabs.io
 31.25.239.132      api16-normal-alisg.mchost.guru
 31.25.239.132      api4.cursor.sh
 31.25.239.132      apis.naukri.com
@@ -241,7 +70,10 @@
 31.25.239.132      arabicstatic.naukimg.com
 31.25.239.132      arrow.com
 31.25.239.132      assessments.nc.naukri.com
+31.25.239.132      assets.grok.com
+31.25.239.132      assistant-s3-pa.googleapis.com
 31.25.239.132      audacy.com
+31.25.239.132      auth.openai.com
 31.25.239.132      authenticate.cursor.sh
 31.25.239.132      autodesk.ae
 31.25.239.132      autodesk.eu
@@ -256,27 +88,34 @@
 31.25.239.132      bms.naukimg.com
 31.25.239.132      bps.openai.com
 31.25.239.132      brawlstarsgame.com
+31.25.239.132      builds.parsec.app
 31.25.239.132      buymeacoffee.com
+31.25.239.132      calendar.notion.so
 31.25.239.132      canva.com
 31.25.239.132      careernavigator.naukri.com
 31.25.239.132      careersite.secure.naukri.com
 31.25.239.132      ccs-service.naukri.com
+31.25.239.132      cdn.oaistatic.com
 31.25.239.132      cerebras.ai
 31.25.239.132      chatbot.naukri.com
+31.25.239.132      chatgpt.com
 31.25.239.132      chess.com
 31.25.239.132      clash.com
-31.25.239.132      claudeusercontent.com
+31.25.239.132      clashofclans.inbox.supercell.com
+31.25.239.132      client-api.linear.app
 31.25.239.132      codeium.com
 31.25.239.132      community-auth.deepl.com
 31.25.239.132      companies.naukri.com
 31.25.239.132      consent.trustarc.com
 31.25.239.132      console.neon.tech
+31.25.239.132      content-management-files.canva.com
 31.25.239.132      controlplane.tailscale.com
 31.25.239.132      corp.naukri.com
 31.25.239.132      crunchyroll.com
 31.25.239.132      css.naukimg.com
 31.25.239.132      cursor-cdn.com
 31.25.239.132      daily-cloudcode-pa.googleapis.com
+31.25.239.132      datalore.jetbrains.com
 31.25.239.132      deepl.app
 31.25.239.132      deepmind.google
 31.25.239.132      dell.com
@@ -291,22 +130,32 @@
 31.25.239.132      dynmap.fmhy.net
 31.25.239.132      dyson.se
 31.25.239.132      echo.naukri.com
+31.25.239.132      edgeservices.bing.com
+31.25.239.132      elevenlabs.io
 31.25.239.132      elgato.com
 31.25.239.132      email1.strava.com
 31.25.239.132      engineering.naukri.com
+31.25.239.132      errortracking.deepl.com
 31.25.239.132      eu.posthog.com
 31.25.239.132      evike.com
 31.25.239.132      experimentation.deepl.com
 31.25.239.132      feeds.naukri.com
 31.25.239.132      filestg.naukri.com
+31.25.239.132      fitbit.google.com
+31.25.239.132      flow.google.com
 31.25.239.132      fmhy.net
 31.25.239.132      framer.com
 31.25.239.132      frontend-api-v3.pump.fun
+31.25.239.132      game-assets.clashofclans.com
+31.25.239.132      game.brawlstarsgame.com
 31.25.239.132      game.squadbustersgame.com
 31.25.239.132      game8.jp
 31.25.239.132      gamestop.com
+31.25.239.132      gemini.google.com
 31.25.239.132      generativeai.google
+31.25.239.132      geolocation.onetrust.com
 31.25.239.132      grok.x.ai
+31.25.239.132      gtm.deepl.com
 31.25.239.132      guilded.gg
 31.25.239.132      haydaygame.com
 31.25.239.132      home.deepl.com
@@ -317,6 +166,8 @@
 31.25.239.132      indeed.com
 31.25.239.132      insightsapi.naukri.com
 31.25.239.132      intel.se
+31.25.239.132      ios.chat.openai.com
+31.25.239.132      ita-free.www.deepl.com
 31.25.239.132      jetbrains.space
 31.25.239.132      jobs.deepl.com
 31.25.239.132      jpreports.naukri.com
@@ -324,6 +175,7 @@
 31.25.239.132      knowledge.broadcom.com
 31.25.239.132      labstailwind.pa.googleapis.com
 31.25.239.132      lego.com
+31.25.239.132      linear.app
 31.25.239.132      lms.naukri.com
 31.25.239.132      login.recruit.naukri.com
 31.25.239.132      lookerstudio.google.com
@@ -357,9 +209,13 @@
 31.25.239.132      nmail-one03-two14-one15-two13.naukri.com
 31.25.239.132      nmail193.naukri.com
 31.25.239.132      noinsight.naukri.com
+31.25.239.132      notebook.google.com
+31.25.239.132      notebooklm.google.com
 31.25.239.132      notion.so
+31.25.239.132      o.pki.goog
 31.25.239.132      octanorm.com
 31.25.239.132      old.fmhy.net
+31.25.239.132      oneshot-free.www.deepl.com
 31.25.239.132      opal.google
 31.25.239.132      openrouter.ai
 31.25.239.132      origin.cursor.com
@@ -368,8 +224,8 @@
 31.25.239.132      pastes.fmhy.net
 31.25.239.132      payload.elevenlabs.io
 31.25.239.132      people-pa.clients6.google.com
-31.25.239.132      platform.claude.ai
 31.25.239.132      platform.parallel.ai
+31.25.239.132      plugins.jetbrains.com
 31.25.239.132      powertoolsuk.co.uk
 31.25.239.132      preview.reve.art
 31.25.239.132      profile.broadcom.com
@@ -384,9 +240,12 @@
 31.25.239.132      resht.naukri.com
 31.25.239.132      restservices.naukri.com
 31.25.239.132      resumeservices.naukri.com
+31.25.239.132      rewards.bing.com
 31.25.239.132      rmsmail.naukri.com
-31.25.239.132      s-cdn.anthropic.com
+31.25.239.132      s.linear.app
 31.25.239.132      scim.strava.com
+31.25.239.132      sdmntpritalynorth.oaiusercontent.com
+31.25.239.132      sdmntprukwest.oaiusercontent.com
 31.25.239.132      secure.last.fm
 31.25.239.132      seeurlpcl.com
 31.25.239.132      shop.last.fm
@@ -397,8 +256,9 @@
 31.25.239.132      squadbusters.com
 31.25.239.132      ssooauth.chaos.com
 31.25.239.132      staging.fn-hackathon-ui.nc.naukri.com
+31.25.239.132      static-assets-1.truthsocial.com
+31.25.239.132      static.linear.app
 31.25.239.132      static.staging.assessment.nc.naukri.com
-31.25.239.132      status.anthropic.com
 31.25.239.132      status.tuta.com
 31.25.239.132      stgmtstmnj.naukri.com
 31.25.239.132      store.last.fm
@@ -417,10 +277,13 @@
 31.25.239.132      ti.com
 31.25.239.132      tokenharbor.ai
 31.25.239.132      trimble.com
+31.25.239.132      truthsocial.com
 31.25.239.132      tutanota.com
 31.25.239.132      ultimaker.com
+31.25.239.132      uploads.linear.app
 31.25.239.132      us-eu.gcpp.cursor.sh
 31.25.239.132      users.wix.com
+31.25.239.132      videos.openai.com
 31.25.239.132      w-x.co
 31.25.239.132      w1.api.test.tuta.com
 31.25.239.132      w11.api.tuta.com
@@ -437,10 +300,10 @@
 31.25.239.132      whimsical.com
 31.25.239.132      wiki.last.fm
 31.25.239.132      windsurf-telemetry.codeium.com
+31.25.239.132      write-free.www.deepl.com
 31.25.239.132      wund.com
 31.25.239.132      www.37signals.com
 31.25.239.132      www.affinity.studio
-31.25.239.132      www.anthropic.com
 31.25.239.132      www.arduino.cc
 31.25.239.132      www.astockcdn.net
 31.25.239.132      www.autocad.com
@@ -455,7 +318,6 @@
 31.25.239.132      www.capcut.com
 31.25.239.132      www.chaos.com
 31.25.239.132      www.chess.com
-31.25.239.132      www.claude.com
 31.25.239.132      www.clickup.com
 31.25.239.132      www.corsair.com
 31.25.239.132      www.cursor-cdn.com
@@ -491,6 +353,7 @@
 31.25.239.132      www.myjetbrains.com
 31.25.239.132      www.naukri.com
 31.25.239.132      www.netapp.com
+31.25.239.132      www.notion.so
 31.25.239.132      www.octanorm.com
 31.25.239.132      www.openrouter.ai
 31.25.239.132      www.pandasecurity.com
@@ -521,26 +384,28 @@
 31.25.239.132      yeggi.com
 31.25.239.132      zapier.com
 
-# === geohide_ru_hosts: 37.221.93.128 (304 domains) ===
-37.221.93.128      a-api.anthropic.com
+# === geohide_ru_hosts: 37.221.93.128 (336 domains) ===
 37.221.93.128      aave.com
+37.221.93.128      account.jetbrains.com
 37.221.93.128      adobe.io
 37.221.93.128      afcs.dellcdn.com
 37.221.93.128      agentn.api3.cursor.sh
 37.221.93.128      agentn.global.api2.cursor.sh
 37.221.93.128      agentn.global.api5.cursor.sh
 37.221.93.128      aida.googleapis.com
+37.221.93.128      aitestkitchen.withgoogle.com
 37.221.93.128      amd.com
-37.221.93.128      anthropic.com
 37.221.93.128      antigravity.google
 37.221.93.128      api.blue.mongodb.com
-37.221.93.128      api.claude.ai
 37.221.93.128      api.deepl.com
 37.221.93.128      api.fmhy.net
+37.221.93.128      api.imgur.com
+37.221.93.128      api.openai.com
 37.221.93.128      api.stumbleguys.com
 37.221.93.128      api.workos.com
 37.221.93.128      api2.cursor.sh
 37.221.93.128      api5.cursor.sh
+37.221.93.128      app.notion.com
 37.221.93.128      app.tuta.com
 37.221.93.128      apply.naukri.com
 37.221.93.128      arduino.cc
@@ -548,13 +413,13 @@
 37.221.93.128      assets-configurator.chess.com
 37.221.93.128      assets.staging.assessment.nc.naukri.com
 37.221.93.128      astockcdn.net
-37.221.93.128      auth.anthropic.com
 37.221.93.128      authenticator.cursor.sh
 37.221.93.128      autodesk.be
 37.221.93.128      autodesk.net
 37.221.93.128      autodiscover.last.fm
 37.221.93.128      autodiscover.naukri.com
 37.221.93.128      avast.com
+37.221.93.128      backend.deepl.com
 37.221.93.128      badoocdn.com
 37.221.93.128      basecampapi.com
 37.221.93.128      bike-components.de
@@ -569,32 +434,39 @@
 37.221.93.128      careers.naukri.com
 37.221.93.128      careersitescdn.naukri.com
 37.221.93.128      cdn-1.strava.com
+37.221.93.128      cdn.platform.openai.com
 37.221.93.128      cgtrader.com
 37.221.93.128      chatclient-mobile.naukri.com
 37.221.93.128      chatgpt.site
 37.221.93.128      cici.com
 37.221.93.128      clashmini.com
 37.221.93.128      clashroyale.com
-37.221.93.128      claude.com
+37.221.93.128      clearance.deepl.com
 37.221.93.128      cm.naukri.com
 37.221.93.128      codeiumdata.com
 37.221.93.128      community.sap.com
 37.221.93.128      company.naukri.com
+37.221.93.128      constellation.linear.app
 37.221.93.128      contentcdn.naukri.com
+37.221.93.128      copilot.microsoft.com
 37.221.93.128      corsair.com
 37.221.93.128      csm.naukri.com
 37.221.93.128      css.naukri.com
 37.221.93.128      cursor.com
 37.221.93.128      dam.strava.com
 37.221.93.128      datastudio.google.com
+37.221.93.128      deepl.com
+37.221.93.128      deezer.com
 37.221.93.128      dellcdn.com
 37.221.93.128      deniko.xyz
 37.221.93.128      dev.strava.com
 37.221.93.128      developers.deepl.com
+37.221.93.128      dict.deepl.com
 37.221.93.128      dl.teamviewer.com
 37.221.93.128      dola.com
 37.221.93.128      download.todesktop.com
 37.221.93.128      dr.miromind.ai
+37.221.93.128      dyson.com
 37.221.93.128      e-learning.naukri.com
 37.221.93.128      ecosia.org
 37.221.93.128      efsanetv.xyz
@@ -608,17 +480,23 @@
 37.221.93.128      fflms.naukri.com
 37.221.93.128      files.naukri.com
 37.221.93.128      filevalidation.naukri.com
+37.221.93.128      fitbitvestibuleshim-pa.googleapis.com
 37.221.93.128      flowmusic.app
 37.221.93.128      fn-hackathon-ui.nc.naukri.com
 37.221.93.128      freakhosting.com
 37.221.93.128      g2a.com
+37.221.93.128      game-assets.clashroyaleapp.com
+37.221.93.128      game.clashroyaleapp.com
 37.221.93.128      game8.co
+37.221.93.128      gamea.clashofclans.com
 37.221.93.128      geller-pa.googleapis.com
 37.221.93.128      geminiweb-pa.clients.google.com
+37.221.93.128      generativelanguage.googleapis.com
 37.221.93.128      graphql.strava.com
 37.221.93.128      grok.x.com
 37.221.93.128      guidedhacking.com
 37.221.93.128      hapi.hentaicdn.org
+37.221.93.128      help.elevenlabs.io
 37.221.93.128      hs.deepl.com
 37.221.93.128      i.fmhy.net
 37.221.93.128      images.contentstack.io
@@ -632,9 +510,12 @@
 37.221.93.128      jira.last.fm
 37.221.93.128      jobs.naukri.com
 37.221.93.128      js.naukimg.com
+37.221.93.128      jules.google.com
+37.221.93.128      labs.google
 37.221.93.128      last.fm
 37.221.93.128      lemmy.fmhy.net
 37.221.93.128      linguee.com
+37.221.93.128      login-wall.deepl.com
 37.221.93.128      lyncdiscover.naukri.com
 37.221.93.128      m102.naukri.com
 37.221.93.128      m83.naukri.com
@@ -675,13 +556,17 @@
 37.221.93.128      onlinetest.nc.naukri.com
 37.221.93.128      opal.google.com
 37.221.93.128      openai.com
+37.221.93.128      operator.chatgpt.com
+37.221.93.128      ott.deepl.com
 37.221.93.128      p.naukri.com
 37.221.93.128      panic.com
 37.221.93.128      pay.test.tuta.com
+37.221.93.128      payment.deezer.com
 37.221.93.128      pg.naukri.com
 37.221.93.128      play.date
 37.221.93.128      pop.naukri.com
 37.221.93.128      ppkas.com
+37.221.93.128      proactivebackend-pa.googleapis.com
 37.221.93.128      promo.strava.com
 37.221.93.128      pt.naukri.com
 37.221.93.128      pulse.naukri.com
@@ -695,10 +580,13 @@
 37.221.93.128      resume.naukri.com
 37.221.93.128      reve.art
 37.221.93.128      rms.naukri.com
+37.221.93.128      robinfrontend-pa.googleapis.com
 37.221.93.128      s.deepl.com
 37.221.93.128      saa.last.fm
 37.221.93.128      scribd.com
+37.221.93.128      sdmntprnortheu.oaiusercontent.com
 37.221.93.128      se.com
+37.221.93.128      security.id.supercell.com
 37.221.93.128      server.codeium.com
 37.221.93.128      shop.strava.com
 37.221.93.128      sip.naukri.com
@@ -708,6 +596,7 @@
 37.221.93.128      squadbustersgame.com
 37.221.93.128      staging.assessment.nc.naukri.com
 37.221.93.128      staging.onlinetest.nc.naukri.com
+37.221.93.128      static.canva.com
 37.221.93.128      static.naukimg.com
 37.221.93.128      stats.fmhy.net
 37.221.93.128      status.fmhy.net
@@ -725,14 +614,17 @@
 37.221.93.128      support.deepl.com
 37.221.93.128      swap-api.pump.fun
 37.221.93.128      tableau.naukri.com
+37.221.93.128      tcr9i.chat.openai.com
 37.221.93.128      tiles.strava.com
 37.221.93.128      trae-api-sg.mchost.guru
 37.221.93.128      trueachievements.com
 37.221.93.128      try.elevenlabs.io
 37.221.93.128      uainvest.com.ua
 37.221.93.128      unleash.codeium.com
+37.221.93.128      upsx.weather.com
 37.221.93.128      us-only.gcpp.cursor.sh
 37.221.93.128      vipvera.com
+37.221.93.128      w.deepl.com
 37.221.93.128      w10.api.tuta.com
 37.221.93.128      w12.api.tuta.com
 37.221.93.128      w15.api.tuta.com
@@ -743,6 +635,8 @@
 37.221.93.128      waa-pa.clients6.google.com
 37.221.93.128      wbgames.com
 37.221.93.128      web-platform.io
+37.221.93.128      webchannel-alkalimakersuite-pa.clients6.google.com
+37.221.93.128      webrtc.chatgpt.com
 37.221.93.128      whitehat.naukri.com
 37.221.93.128      windguru.cz
 37.221.93.128      windsurf.com
@@ -761,13 +655,14 @@
 37.221.93.128      www.bike24.com
 37.221.93.128      www.buf.build
 37.221.93.128      www.buymeacoffee.com
+37.221.93.128      www.canva.com
 37.221.93.128      www.cerebras.ai
 37.221.93.128      www.chatgpt.com
 37.221.93.128      www.cici.com
-37.221.93.128      www.claudemcpclient.com
 37.221.93.128      www.codeium.com
 37.221.93.128      www.crunchyroll.com
 37.221.93.128      www.cursor.com
+37.221.93.128      www.deepl.com
 37.221.93.128      www.dellcdn.com
 37.221.93.128      www.digikey.com
 37.221.93.128      www.dola.com
@@ -827,22 +722,25 @@
 37.221.93.128      x.ai
 37.221.93.128      yupp.ai
 
-# === geohide_ru_hosts: 45.13.237.213 (314 domains) ===
-45.13.237.213      a-cdn.anthropic.com
+# === geohide_ru_hosts: 45.13.237.213 (337 domains) ===
+45.13.237.213      ab.chatgpt.com
 45.13.237.213      accounts.chaos.com
+45.13.237.213      accounts.supercell.com
 45.13.237.213      aeronube.csm.naukri.com
 45.13.237.213      affinity.studio
 45.13.237.213      agentn.api4.cursor.sh
 45.13.237.213      agentn.global.api3.cursor.sh
 45.13.237.213      ai.google.dev
+45.13.237.213      aisandbox-pa.googleapis.com
 45.13.237.213      alkalicore-pa.clients6.google.com
 45.13.237.213      analog.com
 45.13.237.213      antigravity-pa.googleapis.com
 45.13.237.213      antigravity.googleapis.com
 45.13.237.213      api-sg-central.trae.ai
 45.13.237.213      api.cdnlibs.org
-45.13.237.213      api.claude.com
+45.13.237.213      api.elevenlabs.io
 45.13.237.213      api.groq.com
+45.13.237.213      api.jetbrains.ai
 45.13.237.213      api.radarr.video
 45.13.237.213      api.trae.ai
 45.13.237.213      api.x.ai
@@ -853,9 +751,10 @@
 45.13.237.213      applyintegration.naukri.com
 45.13.237.213      arkoselabs.com
 45.13.237.213      assessments.naukri.com
-45.13.237.213      assets-proxy.anthropic.com
 45.13.237.213      assets.x.ai
 45.13.237.213      atlassian.com
+45.13.237.213      auth.deepl.com
+45.13.237.213      auth0.openai.com
 45.13.237.213      autocad.com
 45.13.237.213      autodesk.com
 45.13.237.213      autodesk360.com
@@ -876,13 +775,14 @@
 45.13.237.213      capcut.com
 45.13.237.213      careersite.naukri.com
 45.13.237.213      cat.fmhy.net
+45.13.237.213      cdn.id.supercell.com
 45.13.237.213      cdn.web-platform.io
 45.13.237.213      chaos.com
 45.13.237.213      chatclient.naukri.com
+45.13.237.213      checkout.www.deepl.com
 45.13.237.213      ciscobinary.openh264.org
 45.13.237.213      clashofclans.com
 45.13.237.213      clashroyaleapp.com
-45.13.237.213      claudemcpclient.com
 45.13.237.213      clickup.com
 45.13.237.213      cms-images.mmst.eu
 45.13.237.213      communication.naukri.com
@@ -902,14 +802,17 @@
 45.13.237.213      delivery.naukri.com
 45.13.237.213      demologin.resdex.naukri.com
 45.13.237.213      designer.microsoft.com
+45.13.237.213      developer.nvidia.com
+45.13.237.213      developers.openai.com
 45.13.237.213      digikey.com
 45.13.237.213      dnsspeedtest.online
-45.13.237.213      downloads.claude.ai
+45.13.237.213      download.jetbrains.com
 45.13.237.213      dtm8.dinamicagenerale.com
 45.13.237.213      dyson.de
 45.13.237.213      eapps.naukri.com
 45.13.237.213      ecs.office.com
 45.13.237.213      eleven-public-cdn.elevenlabs.io
+45.13.237.213      elevenreader.io
 45.13.237.213      email.strava.com
 45.13.237.213      eneba.com
 45.13.237.213      enterprise.naukri.com
@@ -918,15 +821,21 @@
 45.13.237.213      experimentation-grpc.deepl.com
 45.13.237.213      f00.esfr.pl
 45.13.237.213      files-s2pb.pbsync.com
+45.13.237.213      files.oaiusercontent.com
+45.13.237.213      fitbit-pa.googleapis.com
 45.13.237.213      flow.google
 45.13.237.213      fmhy.lol
 45.13.237.213      formula1.com
 45.13.237.213      freesearch.naukri.com
+45.13.237.213      game-assets.brawlstarsgame.com
 45.13.237.213      game.boombeachgame.com
+45.13.237.213      game.mocogame.com
 45.13.237.213      game8.co.jp
 45.13.237.213      gamesfirsthelsinki.com
 45.13.237.213      gemini.google
+45.13.237.213      geminiweb-pa.clients6.google.com
 45.13.237.213      genspark.ai
+45.13.237.213      grok.com
 45.13.237.213      guides.fmhy.lol
 45.13.237.213      hayday.com
 45.13.237.213      hiring.naukri.com
@@ -938,6 +847,7 @@
 45.13.237.213      insights.naukri.com
 45.13.237.213      intel.de
 45.13.237.213      interview.strava.com
+45.13.237.213      ita-free.app.deepl.com
 45.13.237.213      jetbrains.com
 45.13.237.213      jobfeeds.naukri.com
 45.13.237.213      jobsearch.naukri.com
@@ -982,6 +892,7 @@
 45.13.237.213      notebook.google
 45.13.237.213      notebooklm.google
 45.13.237.213      notion.com
+45.13.237.213      ntc.party
 45.13.237.213      oaiusercontent.com
 45.13.237.213      old-lemmy.fmhy.net
 45.13.237.213      old.yummyani.me
@@ -995,11 +906,13 @@
 45.13.237.213      pay.tuta.com
 45.13.237.213      pcmag.com
 45.13.237.213      pi.ai
+45.13.237.213      platform.openai.com
 45.13.237.213      playground.google
 45.13.237.213      posting.naukri.com
 45.13.237.213      pr0gramm.com
 45.13.237.213      productupdates.naukri.com
 45.13.237.213      promods.net
+45.13.237.213      public.linear.app
 45.13.237.213      pump.fun
 45.13.237.213      qwant.com
 45.13.237.213      recruiter.naukri.com
@@ -1014,8 +927,10 @@
 45.13.237.213      romsgames.net
 45.13.237.213      s.last.fm
 45.13.237.213      scribdassets.com
+45.13.237.213      sdmntprpolandcentral.oaiusercontent.com
 45.13.237.213      searx.fmhy.net
 45.13.237.213      securitytrails.com
+45.13.237.213      shield.deepl.com
 45.13.237.213      signaler-pa.clients6.google.com
 45.13.237.213      sketchup.com
 45.13.237.213      slack-core.com
@@ -1026,9 +941,10 @@
 45.13.237.213      staging.strava.com
 45.13.237.213      static.deepl.com
 45.13.237.213      static.naukri.com
-45.13.237.213      statsig.anthropic.com
 45.13.237.213      status.strava.com
 45.13.237.213      stgmtstjs.naukri.com
+45.13.237.213      stitch.withgoogle.com
+45.13.237.213      store.supercell.com
 45.13.237.213      stream.camelai.com
 45.13.237.213      streams.bestbuy.com
 45.13.237.213      suggest.naukimg.com
@@ -1036,8 +952,8 @@
 45.13.237.213      supercell.com
 45.13.237.213      supercellcreators.com
 45.13.237.213      supercellstore.com
-45.13.237.213      support.anthropic.com
 45.13.237.213      support.last.fm
+45.13.237.213      sydney.bing.com
 45.13.237.213      target.naukri.com
 45.13.237.213      test.tuta.com
 45.13.237.213      tria.ge
@@ -1058,6 +974,8 @@
 45.13.237.213      w5.naukri.com
 45.13.237.213      w8.api.test.tuta.com
 45.13.237.213      watch.samsung.strava.com
+45.13.237.213      weather.com
+45.13.237.213      web.archive.org
 45.13.237.213      webhooks.naukri.com
 45.13.237.213      webtracker.naukri.com
 45.13.237.213      whoogle.fmhy.net
@@ -1080,13 +998,13 @@
 45.13.237.213      www.canva.dev
 45.13.237.213      www.cgtrader.com
 45.13.237.213      www.chatgpt.site
-45.13.237.213      www.claude.ai
-45.13.237.213      www.claudeusercontent.com
 45.13.237.213      www.coreweave.com
 45.13.237.213      www.cummins.com
 45.13.237.213      www.cursorvm.com
+45.13.237.213      www.deezer.com
 45.13.237.213      www.deniko.xyz
 45.13.237.213      www.digikeyassets.com
+45.13.237.213      www.dyson.com
 45.13.237.213      www.e-learning.naukri.com
 45.13.237.213      www.efsanetv.xyz
 45.13.237.213      www.elgato.com
@@ -1142,224 +1060,3 @@
 45.13.237.213      www.zapier.com
 45.13.237.213      yahoo.naukri.com
 45.13.237.213      zapier-deployment.com
-
-# === Blocklist: ads and trackers (0.0.0.0) ===
-0.0.0.0            1l-hit.mail.ru
-0.0.0.0            1l-hit.vkplay.ru
-0.0.0.0            2mdn-cn.net
-0.0.0.0            2mdn.net
-0.0.0.0            a.market.xiaomi.com
-0.0.0.0            ad.intl.xiaomi.com
-0.0.0.0            ad.mail.ru
-0.0.0.0            ad.mi.com
-0.0.0.0            ad.ozone.ru
-0.0.0.0            ad.xiaomi.com
-0.0.0.0            ad1.xiaomi.com
-0.0.0.0            ad4.mail.ru
-0.0.0.0            adblogger.vk.com
-0.0.0.0            adblogger.vk.ru
-0.0.0.0            adfox.ru
-0.0.0.0            adfox.yandex.ru
-0.0.0.0            adfstat.yandex.ru
-0.0.0.0            admetrica.ru
-0.0.0.0            admob-cn.com
-0.0.0.0            admob.com
-0.0.0.0            admob.xiaomi.com
-0.0.0.0            ads-gate.wildberries.ru
-0.0.0.0            ads-media.wildberries.ru
-0.0.0.0            ads.icq.com
-0.0.0.0            ads.viqeo.tv
-0.0.0.0            ads.vk.ru
-0.0.0.0            ads.wildberries.ru
-0.0.0.0            ads.yandex
-0.0.0.0            ads.yandex.com
-0.0.0.0            ads.yandex.ru
-0.0.0.0            ads.yango.com
-0.0.0.0            ads.youtube.com
-0.0.0.0            adsadvisor.io
-0.0.0.0            adsdk.yandex.ru
-0.0.0.0            adsense.com
-0.0.0.0            adsensecustomsearchads.com
-0.0.0.0            adsenseformobileapps.com
-0.0.0.0            adservice.google.com
-0.0.0.0            adtrafficquality.google
-0.0.0.0            adv.ozon.ru
-0.0.0.0            adv.sec.intl.miui.com
-0.0.0.0            adv.sec.miui.com
-0.0.0.0            adv.vk.com
-0.0.0.0            adv.vk.ru
-0.0.0.0            adv.yandex.com
-0.0.0.0            adv.yandex.ru
-0.0.0.0            advert-api-sandbox.wb.ru
-0.0.0.0            advert-api-sandbox.wildberries.ru
-0.0.0.0            advert-api.wb.ru
-0.0.0.0            advert-api.wildberries.ru
-0.0.0.0            advert-media-api.wb.ru
-0.0.0.0            advert-media-api.wildberries.ru
-0.0.0.0            advertisercommunity.com
-0.0.0.0            advertiserscommunity.com
-0.0.0.0            advk.vk.ru
-0.0.0.0            adwords-community.com
-0.0.0.0            adwords.com
-0.0.0.0            adwordsexpress.com
-0.0.0.0            agency-adv.ozon.ru
-0.0.0.0            alt-ad.mail.ru
-0.0.0.0            alt-r.my.com
-0.0.0.0            amc.yandex.ru
-0.0.0.0            an.mail.ru
-0.0.0.0            an.yandex.ru
-0.0.0.0            analytics-adv.ozon.ru
-0.0.0.0            analytics-alv.google.com
-0.0.0.0            analytics-stage.wildberries.ru
-0.0.0.0            analytics.facebook.com
-0.0.0.0            analytics.mobile.yandex.net
-0.0.0.0            analytics.vk.com
-0.0.0.0            analytics.wildberries.ru
-0.0.0.0            aodahl.com
-0.0.0.0            app-analytics-services-att.com
-0.0.0.0            app-analytics-services.com
-0.0.0.0            app-measurement-cn.com
-0.0.0.0            app-measurement.com
-0.0.0.0            appmetrica.yandex.com
-0.0.0.0            appmetrica.yandex.net
-0.0.0.0            appmetrica.yandex.ru
-0.0.0.0            appmetrica.yango.com
-0.0.0.0            apptracer.ru
-0.0.0.0            b2.mail.ru
-0.0.0.0            beginners-adv.ozon.ru
-0.0.0.0            bs.mail.ru
-0.0.0.0            bs.yandex.ru
-0.0.0.0            clarity.ms
-0.0.0.0            clck.yandex.com
-0.0.0.0            clck.yandex.net
-0.0.0.0            clck.yandex.ru
-0.0.0.0            clck.yango.com
-0.0.0.0            counter.yandex.ru
-0.0.0.0            cxhub.ru
-0.0.0.0            dahl.su
-0.0.0.0            dahlmessenger.com
-0.0.0.0            data.mistat.india.xiaomi.com
-0.0.0.0            data.mistat.intl.xiaomi.com
-0.0.0.0            data.mistat.rus.xiaomi.com
-0.0.0.0            data.mistat.xiaomi.com
-0.0.0.0            doubleclick-cn.net
-0.0.0.0            doubleclick.cn
-0.0.0.0            doubleclick.com
-0.0.0.0            doubleclick.net
-0.0.0.0            facebookads.com
-0.0.0.0            fcmatch.google.com
-0.0.0.0            google-analytics-cn.com
-0.0.0.0            google-analytics-suite.ozon.ru
-0.0.0.0            google-analytics.com
-0.0.0.0            googleadapis.com
-0.0.0.0            googleadapis.l.google.com
-0.0.0.0            googleads-cn.com
-0.0.0.0            googleads.com
-0.0.0.0            googleadservices-cn.com
-0.0.0.0            googleadservices.com
-0.0.0.0            googleadsserving.cn
-0.0.0.0            googleanalytics.com
-0.0.0.0            googleoptimize-cn.com
-0.0.0.0            googleoptimize.com
-0.0.0.0            googlesyndication-cn.com
-0.0.0.0            googlesyndication.com
-0.0.0.0            googletagmanager-cn.com
-0.0.0.0            googletagmanager.com
-0.0.0.0            googletagservices-cn.com
-0.0.0.0            googletagservices.com
-0.0.0.0            googletraveladservices-cn.com
-0.0.0.0            googletraveladservices.com
-0.0.0.0            googlevads-cn.com
-0.0.0.0            informer.yandex.ru
-0.0.0.0            logupdate.avlyun.sec.miui.com
-0.0.0.0            loyalnost-adv.ozon.ru
-0.0.0.0            mail-ads.google.com
-0.0.0.0            marketing-info.wildberries.ru
-0.0.0.0            marketingplatform.google.com
-0.0.0.0            marketplace-sentry.wb.ru
-0.0.0.0            mc.yandex.com
-0.0.0.0            mc.yandex.net
-0.0.0.0            mc.yandex.ru
-0.0.0.0            mc.yango.com
-0.0.0.0            metrics.viqeo.tv
-0.0.0.0            metrika.yandex.com
-0.0.0.0            metrika.yandex.net
-0.0.0.0            metrika.yandex.ru
-0.0.0.0            microsoftads.com
-0.0.0.0            misc.in.duokanbox.com
-0.0.0.0            mobileads.google.com
-0.0.0.0            ms.vk.com
-0.0.0.0            ms.vk.ru
-0.0.0.0            msads.net
-0.0.0.0            myadx.net
-0.0.0.0            mytrk.link
-0.0.0.0            nelreports.net
-0.0.0.0            new-adv.ozon.ru
-0.0.0.0            oneme.ru
-0.0.0.0            pagead.l.google.com
-0.0.0.0            partnerad.l.google.com
-0.0.0.0            pixel.facebook.com
-0.0.0.0            pixel.yandex.com
-0.0.0.0            prodvizhenie-adv.ozon.ru
-0.0.0.0            questions-adv.ozon.ru
-0.0.0.0            r.mail.ru
-0.0.0.0            r0.mail.ru
-0.0.0.0            r0.mradx.net
-0.0.0.0            r1.mail.ru
-0.0.0.0            radar.imgsmail.ru
-0.0.0.0            reef.vk-cdn.net
-0.0.0.0            reklama.mail.ru
-0.0.0.0            relap.mail.ru
-0.0.0.0            report.ap.yandex-net.ru
-0.0.0.0            rs.mail.ru
-0.0.0.0            sentry-cdn.com
-0.0.0.0            sentry-ng.g.smailru.net
-0.0.0.0            sentry.d.mi.com
-0.0.0.0            sentry.d.xiaomi.net
-0.0.0.0            sentry.dev-my.com
-0.0.0.0            sentry.dev-my.games
-0.0.0.0            sentry.io
-0.0.0.0            sentry.ozon.ru
-0.0.0.0            sentry.viqeo.tv
-0.0.0.0            sentry.wb.ru
-0.0.0.0            sferum-dev.ru
-0.0.0.0            sferum.ru
-0.0.0.0            srch-telemeter10.g.smailru.net
-0.0.0.0            stacks.vk-portal.net
-0.0.0.0            stats.music.xiaomi.com
-0.0.0.0            stats.vk-portal.net
-0.0.0.0            t.mail.ru
-0.0.0.0            target.my.com
-0.0.0.0            target.vk.com
-0.0.0.0            target.vk.ru
-0.0.0.0            telega.info
-0.0.0.0            telega.me
-0.0.0.0            tjqonline.cn
-0.0.0.0            top-fwz1.mail.ru
-0.0.0.0            top-staging.mail.ru
-0.0.0.0            trace-flow.ru
-0.0.0.0            tracker-api.my.com
-0.0.0.0            tracker.ai.xiaomi.com
-0.0.0.0            tracker.my.com
-0.0.0.0            tracker.xiaomixiaoai.com
-0.0.0.0            tracking.miui.com
-0.0.0.0            tusco.ru
-0.0.0.0            urchin.com
-0.0.0.0            vk-analytics.ru
-0.0.0.0            web-analytics.wildberries.ru
-0.0.0.0            webvisor.com
-0.0.0.0            webvisor.org
-0.0.0.0            whiteline.mail.ru
-0.0.0.0            xapi.ozon.by
-0.0.0.0            xapi.ozon.com
-0.0.0.0            xapi.ozon.com.by
-0.0.0.0            xapi.ozon.com.kz
-0.0.0.0            xapi.ozon.kz
-0.0.0.0            xapi.ozon.ru
-0.0.0.0            xapi.ozonru.me
-0.0.0.0            xray.mail.ru
-0.0.0.0            yabs.yandex.ru
-0.0.0.0            yads.tech
-0.0.0.0            yandex-metrica.ru
-0.0.0.0            yandexmetrica.com
-0.0.0.0            yango-ads.com
